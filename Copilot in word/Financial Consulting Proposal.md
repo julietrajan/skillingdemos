@@ -186,3 +186,179 @@ Keep each checklist item short and actionable.
 - The original notes retained for comparison.
 
 **Practical note:** Copilot editing and direct insertion behavior can vary by Word version and licensing. If it returns draft text in chat rather than changing the document, insert the result into Word and continue with the next prompt.
+
+
+---
+
+## Complete Copilot in Word capability prompt library (20 demos)
+
+The first rough-notes workflow above is a practical way to generate the proposal used by the prompts below. Each prompt is independently copyable on GitHub.
+
+### 1. Create a consulting proposal from scratch
+
+**Setup:** Open a blank Word document.
+
+```text
+Create a professional consulting proposal for Contoso Financial Services (fictional) on AI-Powered Finance Process Modernization. Include executive summary, challenges, proposed solution, scope, implementation approach, benefits, risks and mitigation, and next steps. Use Heading 1 and Heading 2 styles, concise professional language, bullets and tables where useful. Clearly label assumptions and illustrative figures; do not invent client commitments.
+```
+
+### 2. Format an existing document
+
+**Setup:** Open the generated proposal.
+
+```text
+Format this document as a professional client-facing consulting proposal. Apply consistent heading styles, section hierarchy, paragraph spacing, bullet formatting, and professional table formatting. Bold only important information. Preserve all content and meaning. If a formatting operation cannot be applied directly, tell me which Word controls to use.
+```
+
+### 3. Convert text into a table
+
+**Setup:** Select the implementation roadmap text.
+
+```text
+Convert the selected implementation roadmap into a Word table with columns Phase, Timeline, Key Activities, and Expected Deliverables. Preserve all source information. Use concise wording and a clear table layout. Label any missing timelines or deliverables as To be confirmed rather than inventing them.
+```
+
+### 4. Add a table of contents
+
+**Setup:** Use a proposal with multiple headings.
+
+```text
+Review the document heading hierarchy and apply appropriate Heading 1 and Heading 2 styles. Insert an automatic, updateable table of contents at the beginning of the document, including all major sections and subsections. If you cannot insert the Word TOC field directly, apply the styles and tell me how to use References > Table of Contents.
+```
+
+### 5. Rewrite selected text for a CFO
+
+**Setup:** Select a technical paragraph.
+
+```text
+Rewrite the selected paragraph for the CFO of Contoso Financial Services. Focus on financial implications, business value, operational risk, and investment considerations. Remove unnecessary jargon while preserving all facts, figures, and recommendations. Keep it concise and executive-ready.
+```
+
+### 6. Add a new section
+
+**Setup:** Open the proposal.
+
+```text
+Add a new section titled AI Governance and Responsible Adoption. Cover data privacy, human oversight, reliability, regulatory considerations, accountability, monitoring, and continuous improvement. Align it with the existing proposal. Clearly distinguish recommendations from agreed client requirements.
+```
+
+### 7. Review for inconsistencies
+
+**Setup:** Use the generated proposal.
+
+```text
+Review this proposal for conflicting timelines or numbers, contradictory recommendations, undefined acronyms, missing assumptions, and repeated content. Return a table with Section, Issue, Evidence, and Suggested Correction. Do not edit the document yet. Do not claim a conflict unless the text supports it.
+```
+
+### 8. Generate an executive summary
+
+**Setup:** Use the complete proposal.
+
+```text
+Create a one-page executive summary using only this document. Cover business problem, proposed solution, potential benefits, key risks, implementation timeline, and decisions required. Insert it after the title if supported. Clearly label assumptions and unverified benefits.
+```
+
+### 9. Create an action tracker
+
+**Setup:** Use the next steps and roadmap sections.
+
+```text
+Extract recommended actions and next steps from this document. Create a Word table with Action Item, Suggested Owner, Priority, Target Timeline, and Status. Use To be confirmed for owners and dates not supplied. Add it under a section titled Implementation Action Tracker.
+```
+
+### 10. Add review comments
+
+**Setup:** Use the draft proposal.
+
+```text
+Review the proposal as a quality assurance reviewer. Identify passages with missing evidence, unclear assumptions, broad recommendations, unvalidated financial benefits, or incomplete implementation risks. Add specific, actionable Word review comments at the relevant passages if supported; otherwise produce a comment list with exact section references. Do not rewrite the original text.
+```
+
+### 11. Translate a section
+
+**Setup:** Select the executive summary.
+
+```text
+Translate the selected executive summary into French. Preserve meaning, figures, business terminology, and paragraph structure. Use a professional tone. Insert the translation under the heading French Version without replacing the original text.
+```
+
+### 12. Create a glossary
+
+**Setup:** Use the full proposal.
+
+```text
+Identify technical and business terms in this document. Add a Glossary appendix as a table with Term, Plain-Language Definition, and Business Context. Include relevant terms such as AI Governance, Process Automation, Data Modernization, Risk Assessment, and Operational Efficiency. Avoid introducing unsupported technical claims.
+```
+
+### 13. Create an implementation checklist
+
+**Setup:** Use the recommendations section.
+
+```text
+Turn the implementation recommendations into a readiness checklist grouped under Business, Technical, Data, Security and Compliance, and Change Management. Use checkboxes and short action statements. Insert it at the end of the document. Keep open requirements marked as not yet verified.
+```
+
+### 14. Add a professional cover page
+
+**Setup:** Use the existing proposal.
+
+```text
+Add a separate professional cover page with title AI-Powered Finance Process Modernization, client Contoso Financial Services, prepared by Consulting Advisory Team, date December 2026, and classification Fictional Demo Material. Use a modern consulting layout with strong typography and subtle visual elements. Preserve all existing content. If direct cover-page insertion is unsupported, create the cover content and tell me how to use Insert > Cover Page.
+```
+
+### 15. Apply organizational fonts and colors
+
+**Setup:** Use fictional Contoso branding.
+
+```text
+Apply these fictional Contoso brand guidelines throughout this document: primary Navy #17365D, secondary Teal #008C95, accent Light Blue #DCEAF3; headings Aptos Display Bold, body Aptos 11 pt, title 24 pt, section headings 16 pt. Use navy for major headings, teal for subheadings, and light-blue table header shading. Keep consistent spacing and margins. Preserve all text, tables, and figures. If direct theme editing is unsupported, provide precise Word Design and Styles steps.
+```
+
+### 16. Add headers, footers, and page numbers
+
+**Setup:** Use the branded proposal.
+
+```text
+Add a header with Contoso Financial Services on the left and Finance Process Modernization Proposal on the right. Add a footer with Fictional Demo Material on the left, page number in the center, and December 2026 on the right. Keep the cover page free of header and footer, and start page numbering on the main content. If direct insertion is unavailable, explain the Word Insert and Layout steps.
+```
+
+### 17. Add a document information page
+
+**Setup:** Use the proposal with a cover.
+
+```text
+After the cover page, add a Document Information page with a table containing Document Title, Version 1.0, Prepared By Consulting Advisory Team, Client Contoso Financial Services, Date December 2026, Status Draft for Review, and Classification Fictional Demo Material. Add a brief Document Purpose section. Apply the existing document theme.
+```
+
+### 18. Improve table formatting
+
+**Setup:** Use the roadmap and action tracker tables.
+
+```text
+Review all tables and standardize their appearance: consistent table styles, highlighted header rows, readable column widths, cell alignment and padding, and repeating header rows for tables spanning pages where supported. Use the fictional navy and teal brand palette. Preserve every value and label.
+```
+
+### 19. Add a visual callout box
+
+**Setup:** Use the executive summary.
+
+```text
+Identify the strongest supported recommendation in the executive summary. Add a concise callout titled Key Recommendation with the recommendation, potential business value, and immediate decision needed. Use a light-blue background and navy heading. Do not invent evidence or claim the client has approved the recommendation. If a text box cannot be inserted directly, supply the content and Word steps.
+```
+
+### 20. Standardize the entire document
+
+**Setup:** Use the completed proposal.
+
+```text
+Review and standardize the entire document: heading hierarchy, font family and size, paragraph spacing, lists, tables, page breaks, section spacing, and alignment. Follow the fictional Contoso theme. Preserve all facts and meaning, and flag formatting that still requires manual adjustment.
+```
+
+## Suggested live demonstration sequence
+
+1. Paste the fictional rough notes and run **Rough Notes Prompt 1** to generate the proposal.
+2. Demonstrate **3 (text to table)**, **14 (cover page)**, **15 (branding)**, and **4 (table of contents)** for Word-specific document design.
+3. Demonstrate **7 (consistency review)**, **10 (review comments)**, and **9 (action tracker)** for quality and collaboration.
+4. Finish with **Rough Notes Prompt 2** for client validation questions and **Rough Notes Prompt 3** for a readiness checklist.
+
+**Feature note:** Copilot can draft and edit content, but inserting native Word elements such as an automatic table of contents, page fields, cover page, comments, and some formatting elements may require native Word controls depending on the available Copilot experience.
