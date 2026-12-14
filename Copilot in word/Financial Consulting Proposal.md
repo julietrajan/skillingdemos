@@ -354,6 +354,31 @@ Identify the strongest supported recommendation in the executive summary. Add a 
 Review and standardize the entire document: heading hierarchy, font family and size, paragraph spacing, lists, tables, page breaks, section spacing, and alignment. Follow the fictional Contoso theme. Preserve all facts and meaning, and flag formatting that still requires manual adjustment.
 ```
 
+### 21. Create a visual risk assessment
+
+**Setup:** Use the completed proposal.
+
+```text
+Create a professional risk assessment visual
+for the finance modernization proposal.
+
+Include these illustrative risks:
+- Data Security
+- Integration Complexity
+- AI Accuracy
+- Employee Adoption
+- Implementation Cost
+
+Present them using a visually engaging
+risk matrix or infographic.
+
+Use colors to distinguish risk categories.
+
+Do not assign risk ratings without supporting evidence.
+
+Insert the visual under Risks and Mitigation Strategies.
+```
+
 ## Suggested live demonstration sequence
 
 1. Paste the fictional rough notes and run **Rough Notes Prompt 1** to generate the proposal.
