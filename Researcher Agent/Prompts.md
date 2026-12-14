@@ -1,92 +1,90 @@
-# Researcher Agent Demo | KPMG-Relevant Banking Risk Advisory
+# Researcher Agent Demo: Audit Planning and Risk Research
 
-> **Demo disclaimer:** Contoso Financial Services is fictional. Do not upload confidential KPMG or client data. This is a training scenario, not regulatory or legal advice.
-
-## Scenario
-A fictional Indian bank, **Contoso Financial Services**, has asked an advisory team to identify emerging banking risks and prepare questions for its Audit and Risk Committee.
+> **Scenario:** An independent audit team is planning a review of a fictional financial services organization, Contoso Financial Services. All examples are for training. No actual client data is required.
 
 ## Learning objectives
-- Demonstrate multi-step, source-cited research using **Researcher in Microsoft 365 Copilot**.
-- Distinguish regulatory requirements from guidance and recommendations.
-- Turn external research into client-ready discovery questions.
+- Use Microsoft 365 Copilot **Researcher** for multi-step, source-cited research.
+- Connect emerging risks, applicable standards, and regulatory guidance to an audit plan.
+- Turn research into audit questions, evidence requests, and a risk-based work program.
 
-## Assets and setup
-- Microsoft 365 Copilot access with **Researcher** available.
-- Public web sources; no client data is needed for the first prompt.
-- Optional: create a fictional `Client_Brief.md` containing the following:
+## Preparation and assets
+1. Open **Researcher** under Agents in Microsoft 365 Copilot.
+2. Use public sources for the first demo. No upload is required.
+3. Optionally provide this fictional engagement context in the prompt:
+   - **Organization:** Contoso Financial Services, a fictional financial services provider.
+   - **Operations:** Digital customer services, third-party cloud systems, accounts payable, and internal AI pilots.
+   - **Engagement:** Risk-based internal audit planning, not a statutory audit opinion.
+   - **Jurisdiction:** Not specified. Identify jurisdiction-dependent requirements rather than assuming they apply.
 
-### Optional client brief (copy into a separate file if desired)
-**Client:** Contoso Financial Services (fictional)  
-**Location:** India  
-**Business:** Retail and SME banking  
-**Situation:** Expanding digital banking, third-party cloud services, and internal AI pilots.  
-**Leadership request:** A prioritized view of operational resilience, cybersecurity, fraud, third-party and AI governance risks.  
-**Constraints:** Recommendations should be practical and clearly distinguish confirmed obligations from emerging practices.
+## Demo 1: Research emerging audit risks
 
-## Demo 1: External regulatory and risk landscape
-Open **Researcher** in Microsoft 365 Copilot. Optionally attach the fictional client brief. Paste:
+### Prompt
 
 ```text
-Act as a senior risk advisory consultant supporting Contoso Financial Services, a fictional Indian retail and SME bank.
+Act as an internal audit research specialist preparing a risk-based audit plan for Contoso Financial Services, a fictional financial services organization.
 
-Research the current Indian banking risk landscape, focusing on:
-1. RBI expectations and recent regulatory developments relevant to operational resilience.
-2. Cybersecurity and third-party technology risks.
-3. Digital fraud and customer protection.
-4. Governance of AI systems used in banking.
+Research current and emerging risks in:
+1. Cybersecurity and access management.
+2. Third-party and cloud service providers.
+3. Financial reporting and accounts payable controls.
+4. Operational resilience and business continuity.
+5. Governance and responsible use of AI.
 
-Produce an executive advisory report with:
-- A concise summary of the five most material risk themes.
-- A table showing each risk, potential business impact, relevant official guidance or regulation, and a practical management response.
-- An explicit distinction between binding requirements, regulatory guidance, and suggested good practices.
-- A prioritized list of questions for management.
+For each area, provide:
+- Risk description and potential business impact.
+- Relevant authoritative standards or guidance (such as the IIA Global Internal Audit Standards, NIST CSF 2.0, and NIST AI RMF, where appropriate).
+- Example controls an auditor might expect.
+- Suggested audit procedures and evidence to request.
+- A qualitative risk priority with an explicit rationale.
 
-Prioritize official RBI and other authoritative primary sources. Cite each significant factual claim with a source and publication date. Do not invent legal requirements. State when evidence is incomplete or jurisdiction-dependent.
+Produce a concise, source-cited audit planning brief with a risk matrix. Cite primary sources and dates. Distinguish requirements from voluntary guidance. Do not assume a jurisdiction or invent company-specific findings.
 ```
 
-### Follow-up: Audit and Risk Committee briefing
+### Follow-up: Audit committee briefing
 
 ```text
-Using the sources from your research, draft ten questions the Audit and Risk Committee should ask management. For each question, explain the risk, the evidence the committee should request, and what an adequate management response might cover. Separate sourced facts from recommendations.
+Using the research above, draft ten questions an Audit Committee could ask management. For each, include the underlying risk, the evidence management should provide, and a suggested follow-up audit procedure. Separate sourced facts from professional recommendations.
 ```
 
-## Demo 2: AI governance advisory
+## Demo 2: AI governance audit readiness
+
+### Prompt
 
 ```text
-A fictional Indian financial services organization plans to deploy Microsoft 365 Copilot and AI agents across Finance, HR, Legal, and Customer Operations.
+A fictional organization is introducing Microsoft 365 Copilot and custom AI agents into Finance, HR, Procurement, and Customer Operations.
 
-Research an AI governance assessment approach using ISO/IEC 42001, the NIST AI Risk Management Framework, relevant Indian privacy and banking requirements, and the EU AI Act only where its territorial scope may be relevant.
+Research a practical internal audit approach to AI governance using the NIST AI Risk Management Framework and ISO/IEC 42001 as reference frameworks.
 
 Deliver:
-1. A table of governance risks, recommended controls, accountable functions, and assessment evidence.
-2. Fifteen client discovery questions.
-3. A pragmatic 30/60/90-day assessment roadmap.
-4. Citations to primary sources, with clear notes on which frameworks are voluntary and which rules may be legally binding.
+1. A risk-and-control matrix covering data protection, access, human oversight, model reliability, third-party dependencies, and monitoring.
+2. Fifteen interview questions for process owners.
+3. An evidence request list, with examples of policies, access logs, assessments, and monitoring reports.
+4. A suggested 30/60/90-day audit readiness roadmap.
+5. Open questions about legal and regulatory applicability.
 
-Do not assume every framework or law applies to the client. Identify applicability questions explicitly.
+Cite authoritative sources. Explain that voluntary frameworks are not automatically legal requirements. Do not state that the organization is compliant or noncompliant without evidence.
 ```
 
-## Presenter talk track
-1. **Set the scene:** “An advisory team needs to understand the external risk landscape before assessing the client.”
-2. **Run Researcher:** Point out the breadth of sources and the structured report.
-3. **Inspect citations:** Open a cited official source and check that the claim is supported.
-4. **Ask a follow-up:** Show how research becomes concrete committee questions.
-5. **Transition:** “Now that we know what to look for, Analyst can examine the client’s internal data.”
+### Follow-up: Convert research into an audit work program
 
-## What to validate live
-- Does the output cite primary sources and dates?
-- Does it distinguish mandatory obligations from recommendations?
-- Are assumptions, jurisdiction, and uncertainties explicit?
-- Can a consultant trace each major recommendation to evidence?
+```text
+Turn the AI governance assessment into an audit work program with columns: Risk, Control Objective, Audit Procedure, Evidence Required, and Potential Exception. Prioritize the tests and explain your assumptions.
+```
 
-## Suggested timing
-- Introduction: 2 minutes
-- Research prompt: 5–8 minutes (execution time varies)
-- Citation review and follow-up: 4 minutes
-- Wrap-up: 1 minute
+## Presenter flow (12–15 minutes)
+1. **Set the context (2 min):** An audit team needs a defensible starting point before fieldwork.
+2. **Run Demo 1 (5 min):** Highlight cross-source synthesis and citations.
+3. **Inspect a citation (2 min):** Check that the source actually supports the statement.
+4. **Run a follow-up (3 min):** Convert research into audit committee questions.
+5. **Close (1–3 min):** Researcher informs audit planning; it does not establish audit findings.
 
-## References
-- [Microsoft Learn: Researcher agent](https://learn.microsoft.com/en-us/copilot/manage/researcher-agent)
-- [Reserve Bank of India](https://www.rbi.org.in/)
+## What to emphasize
+- Researcher helps with external evidence and planning, not transaction-level testing.
+- Audit scope, applicability, and risk ratings require professional judgment.
+- Verify citations, publication dates, and whether a standard is mandatory.
+
+## Useful references
+- [Researcher in Microsoft Copilot](https://learn.microsoft.com/en-us/copilot/manage/researcher-agent)
+- [IIA Global Internal Audit Standards](https://www.theiia.org/en/standards/2024-standards/global-internal-audit-standards/)
+- [NIST Cybersecurity Framework](https://www.nist.gov/cyberframework)
 - [NIST AI Risk Management Framework](https://www.nist.gov/itl/ai-risk-management-framework)
-- [ISO/IEC 42001 overview](https://www.iso.org/standard/81230.html)
