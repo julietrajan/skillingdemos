@@ -109,9 +109,70 @@ Create an agenda slide with four distinct cards: Business Challenges, Transforma
 Create a slide titled "From Traditional Operations to AI-Enabled Operations" using a two-column before-and-after layout. Before: Manual Document Processing; Reactive Risk Identification; Fragmented Reporting; Repetitive Administrative Work. After: Intelligent Document Processing; Proactive Risk Monitoring; Unified Analytics Dashboards; AI-Assisted Workflows. Use icons and strong visual contrast, without claiming these outcomes are already achieved.
 ```
 
+## 13. Add speaker notes
+
+```text
+Add speaker notes to each slide. Include an opening statement, explanation of key points, one practical business example, and a transition to the next slide. Use a conversational executive tone, approximately one minute per slide. If direct note insertion is unavailable, provide notes ready to paste into the Notes pane.
+```
+
+## 14. Combine three slides into one
+
+```text
+Combine slides 3, 4, and 5 into one new executive summary slide with three distinct sections. Preserve essential facts and recommendations, remove duplication, and keep the original slides until I review the result. If direct consolidation is unavailable, draft the new slide content and layout.
+```
+
+## 15. Split a content-heavy slide
+
+```text
+Review slide 6 and split it into two slides: "Key Business Opportunities" and "Implementation Considerations". Distribute existing information logically, preserve important details, and use clear layouts. If direct splitting is unavailable, propose exact content for both slides.
+```
+
+## 16. Reorganize the slide sequence
+
+```text
+Reorganize this presentation into an executive storyline: 1. Business challenges; 2. Why transformation is necessary; 3. Proposed solutions; 4. Expected business benefits; 5. Implementation roadmap; 6. Risks and mitigation; 7. Decisions required. Preserve the original facts and explain what you changed. Do not delete content without review.
+```
+
+## 17. Add a conclusion slide
+
+```text
+Add a final slide titled "Key Recommendations and Next Steps". Based only on the existing presentation, highlight three recommendations, immediate next steps, and decisions required from leadership. Use a concise executive layout and do not invent recommendations.
+```
+
+## 18. Create an appendix from detailed slides
+
+```text
+Identify slides with excessive technical or operational detail and move suitable slides into an appendix. Keep the main presentation focused on business outcomes, recommendations, risks, and decisions. Preserve all details and identify slides moved. If you cannot move them directly, recommend a specific appendix plan.
+```
+
+## 21. Add slide transitions
+
+```text
+Apply subtle, consistent Fade transitions across this presentation with a short duration. Avoid distracting effects and preserve content. If you cannot apply transitions directly, explain the PowerPoint steps to do so.
+```
+
+## 23. Animate elements on a slide
+
+```text
+On the selected four-stage transformation roadmap slide, animate Assessment, Pilot, Implementation, and Optimization in that order. Use subtle Appear or Fade entrance effects, one stage per click. Preserve the layout. If you cannot apply animations directly, explain the exact steps using the PowerPoint Animations pane.
+```
+
+## 24. Animate entire presentation
+
+```text
+Review the entire presentation and apply professional, subtle animations to enhance visual storytelling.
+```
+
 ## Suggested live sequence
 
-For a short demo, use **1 → 2 → 3 → 4 → 5 → 9 → 10 → 12**. For a longer demo, add the governance hierarchy, comparison, timeline, and interactive navigation examples.
+Start with **1–4**, then demonstrate **5 (SmartArt), 13 (speaker notes), 14 (combine slides), 15 (split a slide), 21 (transitions), and 23 (animations)**. Use other prompts as time permits.
+
+## Demo tips and feature limitations
+
+- Use the fictional Contoso Financial Services proposal for the Word-to-PowerPoint demo.
+- Adjust slide numbers in prompts 14 and 15 to match the actual deck.
+- Native SmartArt, direct speaker-note insertion, slide restructuring, transitions, and object animations may not be supported as Copilot actions in every PowerPoint environment. When unsupported, use Copilot's proposed content or instructions and finish with PowerPoint controls.
+- Review all output for accuracy before presenting.
 
 ## References
 
