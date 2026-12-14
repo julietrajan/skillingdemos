@@ -1,6 +1,6 @@
 # Idea Coach | Audit Advisory Demo
 
-**Audience:** KPMG consulting and audit professionals  
+**Audience:** Consulting and audit professionals  
 **Scenario:** A fictional client, Contoso Financial Services, wants to modernize transaction reviews.  
 **Demo objective:** Show how Idea Coach challenges assumptions and develops practical alternatives.
 
